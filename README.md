@@ -9,8 +9,6 @@ Rust broker connects a secret-free browser to Paseo, named Realtime voice profil
 dictation cleanup profiles while keeping every write behind an explicit proposal and confirmation
 gate.
 
-![The Paseo Voice dashboard showing independent xAI voice and local dictation cleanup profiles in mock mode](docs/assets/dashboard.png)
-
 The dashboard receives only safe profile metadata from the broker. Endpoint URLs, credential IDs,
 secret references, and secret values never reach the browser.
 
